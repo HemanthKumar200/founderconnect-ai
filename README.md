@@ -1,5 +1,9 @@
 # FounderConnect AI
 
+## Demo
+- Frontend: https://founderconnect-ai.vercel.app
+- API health: https://founderconnect-api.vercel.app/api/health/
+
 FounderConnect AI is an evidence-based cold-outreach workspace for students and early-career candidates who want to discover relevant Indian startup founders.
 
 ## Features

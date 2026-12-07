@@ -24,3 +24,5 @@
 | Profile page live verification | Pass | Profile fields, skill tags and array values render correctly after normalization |
 | Discover page live verification | Pass | Startup cards and source links render in the responsive browser UI |
 | Sidebar live verification | Pass | PascalCase icon components render; no lowercase React component warnings |
+| Vercel frontend deployment | Pass | https://founderconnect-ai.vercel.app returned HTTP 200 |
+| Vercel API health deployment | Pass | https://founderconnect-api.vercel.app/api/health/ returned `{"status":"ok","service":"FounderConnect AI"}` |

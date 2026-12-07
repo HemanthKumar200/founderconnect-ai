@@ -3,7 +3,10 @@ import { BrowserRouter, NavLink, Route, Routes, useNavigate, useParams, useLocat
 import { LayoutDashboard, UserRound, Search, Users, Mail, Send, Settings as SettingsIcon, LogOut, Menu, X, Upload, ExternalLink, Building2, MapPin, ArrowRight, CheckCircle2, Copy, Download, Sparkles } from 'lucide-react'
 import axios from 'axios'
 
-const api = axios.create({ baseURL: '/api', withCredentials: true })
+const api = axios.create({
+  baseURL: (import.meta.env.VITE_API_BASE_URL || '/api').replace(/\/$/, ''),
+  withCredentials: true,
+})
 
 const nav = [
   ['Overview','/app','',LayoutDashboard], ['My Profile','/app/profile','',UserRound], ['Discover','/app/discover','',Search],
